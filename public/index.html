@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketing Nexus</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%231d4ed8' d='M8 1l2 4h4l-3 3 1 4-4-2.5L4 12l1-4L2 5h4z'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2"  y="12" width="4" height="8" rx="1.5" fill="rgba(255,255,255,0.70)"/>
+            <rect x="9"  y="7"  width="4" height="13" rx="1.5" fill="rgba(255,255,255,0.90)"/>
+            <rect x="16" y="10" width="4" height="10" rx="1.5" fill="rgba(255,255,255,0.70)"/>
+            <path d="M4 11 C7 8 10 5.5 11 6 C13 6.5 15 9 18 8.5" stroke="rgba(255,255,255,0.95)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="8.5" r="1.6" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Marketing Nexus</div>
+          <div class="brand-sub">DEWA · AI Adoption Team</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <!-- Injected by app.js -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="footer-dewa-name">DEWA</div>
+        <div class="footer-info">AI Adoption Team · 2026</div>
+      </div>
+    </aside>
+
+    <div class="main" id="main">
+      <header class="main-header">
+        <div class="header-left">
+          <h1 class="page-title" id="page-title">Dashboard</h1>
+          <p class="page-sub" id="page-sub">Overview of all marketing activities</p>
+        </div>
+        <div class="header-right">
+          <span class="header-date" id="header-date"></span>
+          <span class="header-badge">DEWA · Marketing Nexus</span>
+        </div>
+      </header>
+      <div id="main-content"></div>
+    </div>
+
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

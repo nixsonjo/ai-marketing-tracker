@@ -1,0 +1,27 @@
+{
+  "name": "ai-adoption-marketing-tracker",
+  "version": "1.0.0",
+  "description": "AI Adoption Marketing Team Activity Tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "marketing",
+    "tracker",
+    "dewa",
+    "ai-adoption"
+  ],
+  "author": "DEWA AI Adoption Marketing Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "pg": "^8.20.0"
+  }
+}
